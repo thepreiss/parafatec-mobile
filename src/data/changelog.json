@@ -1,0 +1,50 @@
+{
+  "versions": [
+    {
+      "version": "2.5.2",
+      "date": "2026-08-16",
+      "features": [
+        "Implementado 'Soft Delete' para mensalistas, preservando integridade financeira de dados passados",
+        "Adicionada nova função para restaurar pagamentos órfãos em históricos passados (Painel Gestor)"
+      ]
+    },
+    {
+      "version": "2.5.2",
+      "date": "2026-08-16",
+      "features": [
+        "Implementado 'Soft Delete' para mensalistas, preservando integridade financeira de dados passados",
+        "Adicionada nova função para restaurar pagamentos órfãos em históricos passados (Painel Gestor)"
+      ]
+    },
+    {
+      "version": "2.5.1",
+      "date": "2026-08-08",
+      "features": [
+        "Controle de dias permitidos para mensalistas",
+        "Cobrança de diárias extras (uso fora do plano)"
+      ]
+    },
+    {
+      "version": "2.5.0",
+      "date": "2026-07-21",
+      "features": [
+        "Notificações Push em 2º plano (FCM) para pagamentos e renovações",
+        "Opção de Ativar/Desativar notificações na tela de Configurações"
+      ]
+    },
+    {
+      "version": "2.4.1",
+      "date": "2026-07-17",
+      "features": [
+        "Identificação visual web-cadastro em mensalistas",
+        "Visualizador de recibos/contratos (PDF)",
+        "Nova tela de Gestão de Despesas",
+        "Novo Mural de Avisos com comunicação em tempo real"
+      ],
+      "fixes": [
+        "Estabilização de build de CI",
+        "Ajuste na tipagem do Período de Mensalistas"
+      ]
+    }
+  ]
+}
